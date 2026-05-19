@@ -1,0 +1,9 @@
+[package]
+name = "kernel-mycelium"
+version = "0.1.0"
+edition = "2021"
+description = "Adaptive graph-based communication network inspired by fungal mycelium"
+license = "MIT"
+repository = "https://github.com/Unstable-Kernel/mycelium"
+
+[dependencies]
